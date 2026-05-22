@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>My Portfolio Website</title>
+
+  <!-- Favicon -->
+  <link rel="icon"
+    href="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    html{
+      scroll-behavior:smooth;
+    }
+
+    body{
+      background:linear-gradient(120deg,#89f7fe,#66a6ff);
+      color:white;
+      line-height:1.6;
+    }
+
+    /* HEADER */
+
+    header{
+      background:#222;
+      padding:20px;
+      text-align:center;
+      position:sticky;
+      top:0;
+      z-index:1000;
+    }
+
+    header h1{
+      margin-bottom:15px;
+    }
+
+    nav a{
+      text-decoration:none;
+      color:white;
+      margin:10px;
+      padding:10px 20px;
+      background:#444;
+      border-radius:8px;
+      transition:0.3s;
+      display:inline-block;
+    }
+
+    nav a:hover{
+      background:white;
+      color:black;
+    }
+
+    /* HOME SECTION */
+
+    .home{
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      gap:40px;
+      padding:60px 20px;
+      flex-wrap:wrap;
+      min-height:100vh;
+    }
+
+    .home-text{
+      max-width:500px;
+    }
+
+    .home img{
+      width:350px;
+      max-width:100%;
+      border-radius:15px;
+      box-shadow:0 10px 25px rgba(0,0,0,0.3);
+    }
+
+    /* SECTIONS */
+
+    .section{
+      padding:60px 20px;
+    }
+
+    h1,h2{
+      margin-bottom:20px;
+    }
+
+    ul,ol{
+      margin-left:30px;
+      margin-bottom:20px;
+    }
+
+    /* TABLE */
+
+    table{
+      width:100%;
+      border-collapse:collapse;
+      margin-top:20px;
+      margin-bottom:30px;
+      background:white;
+      color:black;
+    }
+
+    table th{
+      background:#333;
+      color:white;
+    }
+
+    table th,
+    table td{
+      border:1px solid #ddd;
+      padding:12px;
+      text-align:center;
+    }
+
+    table tr:hover{
+      background:#f1f1f1;
+    }
+
+    /* MEDIA */
+
+    .media-container{
+      display:flex;
+      gap:20px;
+      flex-wrap:wrap;
+    }
+
+    .left,
+    .right{
+      flex:1;
+      min-width:300px;
+    }
+
+    .left img{
+      width:100%;
+      margin-bottom:20px;
+      border-radius:12px;
+    }
+
+    iframe{
+      width:100%;
+      aspect-ratio:16/9;
+      border:none;
+      border-radius:12px;
+      margin-bottom:20px;
+    }
+
+    /* CONTACT */
+
+    .contact-box{
+      background:rgba(255,255,255,0.2);
+      padding:30px;
+      border-radius:15px;
+      max-width:700px;
+      margin:auto;
+      backdrop-filter:blur(5px);
+    }
+
+    .contact-box p{
+      margin:10px 0;
+      font-size:18px;
+    }
+
+    /* FOOTER */
+
+    footer{
+      background:#222;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+
+    /* RESPONSIVE */
+
+    @media(max-width:768px){
+
+      .home{
+        flex-direction:column;
+        text-align:center;
+      }
+
+      nav a{
+        margin:5px;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <header>
+
+    <h1>My Portfolio Website</h1>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#hobbies">Hobbies</a>
+      <a href="#media">Media</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+  </header>
+
+  <!-- HOME SECTION -->
+
+  <section class="home" id="home">
+
+    <div class="home-text">
+
+      <h2>Hello, I am Bibi Masooma</h2>
+
+      <p>
+        I am a student of Web Programming Languages.
+        This portfolio website contains my hobbies,
+        favorite media, games, and contact details.
+      </p>
+
+      <br>
+
+      <p>
+        I love designing websites and learning modern web development.
+      </p>
+
+    </div>
+
+    <img src="https://picsum.photos/400/300"
+      alt="Profile Image">
+
+  </section>
+
+  <!-- HOBBIES SECTION -->
+
+  <section class="section" id="hobbies">
+
+    <h1>My Hobbies</h1>
+
+    <h2>Favorite Hobbies</h2>
+
+    <ul>
+      <li>Photography</li>
+      <li>Gaming</li>
+      <li>Traveling</li>
+      <li>Watching Movies</li>
+    </ul>
+
+    <h2>Favorite Games</h2>
+
+    <ol>
+      <li>Free Fire</li>
+      <li>PUBG</li>
+      <li>Cricket</li>
+      <li>Football</li>
+    </ol>
+
+    <!-- TABLE 1 -->
+
+    <h2>Favorite Hobbies Table</h2>
+
+    <table>
+
+      <tr>
+        <th>Hobby</th>
+        <th>Time Spend</th>
+      </tr>
+
+      <tr>
+        <td>Gaming</td>
+        <td>2 Hours</td>
+      </tr>
+
+      <tr>
+        <td>Photography</td>
+        <td>1 Hour</td>
+      </tr>
+
+      <tr>
+        <td>Traveling</td>
+        <td>3 Hours</td>
+      </tr>
+
+    </table>
+
+    <!-- TABLE 2 -->
+
+    <h2>Favorite Games Table</h2>
+
+    <table>
+
+      <tr>
+        <th>My Favorite Game</th>
+        <th>Friend Favorite Game</th>
+      </tr>
+
+      <tr>
+        <td>PUBG</td>
+        <td>Free Fire</td>
+      </tr>
+
+      <tr>
+        <td>Cricket</td>
+        <td>Football</td>
+      </tr>
+
+    </table>
+
+  </section>
+
+  <!-- MEDIA SECTION -->
+
+  <section class="section" id="media">
+
+    <h1>My Favorite Media</h1>
+
+    <div class="media-container">
+
+      <!-- LEFT SIDE -->
+
+      <div class="left">
+
+        <img src="https://picsum.photos/500/300?1"
+          alt="Gallery Image 1">
+
+        <img src="https://picsum.photos/500/300?2"
+          alt="Gallery Image 2">
+
+      </div>
+
+      <!-- RIGHT SIDE -->
+
+      <div class="right">
+
+        <iframe
+          src="https://www.youtube.com/embed/tgbNymZ7vqY"
+          title="YouTube video 1"
+          allowfullscreen>
+        </iframe>
+
+        <iframe
+          src="https://www.youtube.com/embed/kXYiU_JCYtU"
+          title="YouTube video 2"
+          allowfullscreen>
+        </iframe>
+
+        <iframe
+          src="https://www.youtube.com/embed/3JZ_D3ELwOQ"
+          title="YouTube video 3"
+          allowfullscreen>
+        </iframe>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CONTACT SECTION -->
+
+  <section class="section" id="contact">
+
+    <h1>Contact Me</h1>
+
+    <div class="contact-box">
+
+      <p><strong>Name:</strong> Bibi Masooma</p>
+
+      <p><strong>Designation:</strong> Student</p>
+
+      <p><strong>Email:</strong> bibimasooma@gmail.com</p>
+
+      <p><strong>Phone:</strong> 0300-1234567</p>
+
+      <p><strong>Group Members:</strong> Bibi Masooma - ID 37771</p>
+
+      <br>
+
+      <!-- GOOGLE MAP -->
+
+      <iframe
+        src="https://www.google.com/maps?q=Rawalpindi&output=embed"
+        height="300"
+        loading="lazy">
+      </iframe>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <p>© 2026 My Portfolio Website | All Rights Reserved</p>
+
+  </footer>
+
+</body>
+
+</html>
